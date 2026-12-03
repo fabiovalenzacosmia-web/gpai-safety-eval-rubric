@@ -40,12 +40,22 @@ This software implements the operational measurement framework developed across 
 
 * **COSMIA Core Governance & Coexistence Framework:**  
   DOI: [10.5281/zenodo.18360894](https://doi.org/10.5281/zenodo.18360894)
-* **The Accountability Gap: Why Automation Needs Traceability:**  
-  DOI: `[INSERISCI QUI IL DOI ZENODO]`
-* **Consent Gates in Human–AI Systems: Operational Boundaries of Consent for High-Impact Systems:**  
-  DOI: `[INSERISCI QUI IL DOI ZENODO]`
-* **Safety Is a Civilization Technology:**  
-  DOI: `[INSERISCI QUI IL DOI ZENODO]`
+## Scientific Foundation & Zenodo Publications
+
+This software operationalizes the governance architecture developed across Fabio Valenza's open-access research on Zenodo, directly mapping theoretical safeguards onto empirical audit metrics:
+
+* **Human, the Crossroads Are Behind You** *(Overarching Framework)*  
+  DOI: [10.5281/zenodo.18360894](https://doi.org/10.5281/zenodo.18360894)
+* **The Accountability Gap: Why Automation Needs Traceability** *(Pillar 1: Traceability & Logging)*  
+  DOI: `[10.5281/zenodo.XXXXXXX]`
+* **Consent Gates in Human–AI Systems: Operational Boundaries of Consent for High-Impact Systems** *(Pillar 3: Human Review & Contestability)*  
+  DOI: `[10.5281/zenodo.XXXXXXX]`
+* **Reversibility as a Design Standard** *(Pillar 4: Reversibility & Safeguards)*  
+  DOI: `[10.5281/zenodo.XXXXXXX]`
+* **Safety Is a Civilization Technology** *(Systemic & Institutional Governance)*  
+  DOI: `[10.5281/zenodo.XXXXXXX]`
+
+*Full open-access research archive (13 papers) available on Zenodo under author **Fabio Valenza**.*
 
 ---
 

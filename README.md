@@ -53,7 +53,7 @@ This software operationalizes the governance architecture developed across Fabio
 * **Reversibility as a Design Standard** *(Pillar 4: Reversibility & Safeguards)*  
   DOI: `[10.5281/zenodo.XXXXXXX]`
 * **Safety Is a Civilization Technology** *(Systemic & Institutional Governance)*  
-  DOI: `[10.5281/zenodo.XXXXXXX]`
+  DOI: `[[10.5281/zenodo.XXXXXXX]](https://zenodo.org/records/19681306) `
 
 *Full open-access research archive (13 papers) available on Zenodo under author **Fabio Valenza**.*
 

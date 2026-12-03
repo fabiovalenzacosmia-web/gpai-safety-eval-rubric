@@ -36,14 +36,6 @@ To detect **Accountability Gaps**—where tight coupling and operational speed o
 
 ## Scientific Foundation & Zenodo Publications
 
-This software implements the operational measurement framework developed across Fabio Valenza's open-access research papers on Zenodo:
-
-* **COSMIA Core Governance & Coexistence Framework:**  
-  DOI: [10.5281/zenodo.18360894](https://doi.org/10.5281/zenodo.18360894)
-## Scientific Foundation & Zenodo Publications
-
-## Scientific Foundation & Zenodo Publications
-
 This software operationalizes the governance architecture developed across Fabio Valenza's open-access research on Zenodo, directly mapping theoretical safeguards onto empirical audit metrics:
 
 * **Human, the Crossroads Are Behind You** *(Overarching Framework)*  
